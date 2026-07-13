@@ -6,7 +6,7 @@ export default function Page() {
   return (
     <main style={{ minHeight: "100vh", display: "grid", placeItems: "center", padding: 20 }}>
       {/* Use mediaType="image" with a photo in /public, or mediaType="video" */}
-      <LovePrank mediaSrc="/WMT profile me.jpg" mediaType="image" />
+      <LovePrank mediaSrc="/proposal-photo.jpeg" mediaType="image" />
       {/*
         Example for video:
         <LovePrank mediaSrc="/clip.mp4" mediaType="video" />
